@@ -1,0 +1,16 @@
+{
+  "name": "fetch_axios",
+  "version": "1.0.0",
+  "description": "Aplicación web para consumir la API de Rick & Morty comparando Fetch y Axios.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "fetch",
+    "axios",
+    "api",
+    "javascript",
+    "rick-and-morty"
+  ],
+  "license": "ISC"
+}

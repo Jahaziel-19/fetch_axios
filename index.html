@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Consumo de APIs con Fetch y Axios</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="hero">
+        <h1>Personajes de Rick &amp; Morty</h1>
+        <p class="subtitle">
+          Compara el consumo de la API pública usando <code>fetch</code> y <code>axios</code>.
+        </p>
+
+        <div class="controls">
+          <button id="fetch-btn" type="button" class="btn btn-fetch">
+            Obtener con Fetch
+          </button>
+          <button id="axios-btn" type="button" class="btn btn-axios">
+            Obtener con Axios
+          </button>
+          <button id="clear-btn" type="button" class="btn btn-clear">
+            Limpiar
+          </button>
+        </div>
+
+        <p id="status-message" class="status-message" aria-live="polite">
+          Selecciona un botón para cargar los personajes desde la API.
+        </p>
+      </header>
+
+      <section aria-label="Listado de personajes">
+        <div id="data-container" class="data-container"></div>
+      </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
